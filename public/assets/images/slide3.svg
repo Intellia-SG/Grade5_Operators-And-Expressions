@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="bg3" cx="35%" cy="25%" r="80%">
+      <stop offset="0%" stop-color="#3b1d7a"/>
+      <stop offset="55%" stop-color="#190c42"/>
+      <stop offset="100%" stop-color="#09041c"/>
+    </radialGradient>
+    <linearGradient id="gold3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <filter id="glow3">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg3)"/>
+  <!-- Stars -->
+  <circle cx="80" cy="90" r="3" fill="#fde047" opacity="0.8"/>
+  <circle cx="710" cy="120" r="4" fill="#38bdf8" opacity="0.8"/>
+  <circle cx="150" cy="700" r="3" fill="#c084fc" opacity="0.7"/>
+  <circle cx="670" cy="680" r="3.5" fill="#fde047" opacity="0.7"/>
+  <circle cx="420" cy="55" r="2.5" fill="#ffffff" opacity="0.6"/>
+
+  <!-- Header Banner -->
+  <rect x="110" y="48" width="580" height="84" rx="42" fill="#14082c" stroke="#facc15" stroke-width="4" filter="url(#glow3)"/>
+  <text x="400" y="102" text-anchor="middle" font-family="Nunito, Arial, sans-serif" font-weight="900" font-size="38" fill="#facc15">MULTIPLICATION (*)</text>
+
+  <!-- Formula Holo Card -->
+  <rect x="150" y="160" width="500" height="110" rx="28" fill="#0f172a" fill-opacity="0.88" stroke="#38bdf8" stroke-width="4"/>
+  <text x="400" y="216" text-anchor="middle" font-family="monospace" font-weight="900" font-size="52" fill="#ffffff">4 <tspan fill="#38bdf8">*</tspan> 3 = <tspan fill="#facc15">12</tspan></text>
+  <text x="400" y="252" text-anchor="middle" font-family="Nunito, Arial, sans-serif" font-weight="800" font-size="22" fill="#cbd5e1">4 Trays × 3 Cosmic Cupcakes Each = 12 Cupcakes!</text>
+
+  <!-- 4 Trays of 3 Cupcakes -->
+  <!-- Tray 1 -->
+  <g transform="translate(80,315)">
+    <rect width="290" height="145" rx="22" fill="#1e1147" stroke="#c084fc" stroke-width="3"/>
+    <text x="145" y="34" text-anchor="middle" font-family="Nunito, Arial, sans-serif" font-weight="900" font-size="20" fill="#e9d5ff">Tray 1</text>
+    <g transform="translate(48,55)">
+      <path d="M8,45 L42,45 L36,72 L14,72 Z" fill="#38bdf8"/><ellipse cx="25" cy="40" rx="22" ry="14" fill="#f472b6"/><circle cx="25" cy="24" r="6" fill="#facc15"/>
+    </g>
+    <g transform="translate(120,55)">
+      <path d="M8,45 L42,45 L36,72 L14,72 Z" fill="#38bdf8"/><ellipse cx="25" cy="40" rx="22" ry="14" fill="#f472b6"/><circle cx="25" cy="24" r="6" fill="#facc15"/>
+    </g>
+    <g transform="translate(192,55)">
+      <path d="M8,45 L42,45 L36,72 L14,72 Z" fill="#38bdf8"/><ellipse cx="25" cy="40" rx="22" ry="14" fill="#f472b6"/><circle cx="25" cy="24" r="6" fill="#facc15"/>
+    </g>
+  </g>
+  <!-- Tray 2 -->
+  <g transform="translate(430,315)">
+    <rect width="290" height="145" rx="22" fill="#1e1147" stroke="#c084fc" stroke-width="3"/>
+    <text x="145" y="34" text-anchor="middle" font-family="Nunito, Arial, sans-serif" font-weight="900" font-size="20" fill="#e9d5ff">Tray 2</text>
+    <g transform="translate(48,55)">
+      <path d="M8,45 L42,45 L36,72 L14,72 Z" fill="#38bdf8"/><ellipse cx="25" cy="40" rx="22" ry="14" fill="#f472b6"/><circle cx="25" cy="24" r="6" fill="#facc15"/>
+    </g>
+    <g transform="translate(120,55)">
+      <path d="M8,45 L42,45 L36,72 L14,72 Z" fill="#38bdf8"/><ellipse cx="25" cy="40" rx="22" ry="14" fill="#f472b6"/><circle cx="25" cy="24" r="6" fill="#facc15"/>
+    </g>
+    <g transform="translate(192,55)">
+      <path d="M8,45 L42,45 L36,72 L14,72 Z" fill="#38bdf8"/><ellipse cx="25" cy="40" rx="22" ry="14" fill="#f472b6"/><circle cx="25" cy="24" r="6" fill="#facc15"/>
+    </g>
+  </g>
+  <!-- Tray 3 -->
+  <g transform="translate(80,490)">
+    <rect width="290" height="145" rx="22" fill="#1e1147" stroke="#c084fc" stroke-width="3"/>
+    <text x="145" y="34" text-anchor="middle" font-family="Nunito, Arial, sans-serif" font-weight="900" font-size="20" fill="#e9d5ff">Tray 3</text>
+    <g transform="translate(48,55)">
+      <path d="M8,45 L42,45 L36,72 L14,72 Z" fill="#38bdf8"/><ellipse cx="25" cy="40" rx="22" ry="14" fill="#f472b6"/><circle cx="25" cy="24" r="6" fill="#facc15"/>
+    </g>
+    <g transform="translate(120,55)">
+      <path d="M8,45 L42,45 L36,72 L14,72 Z" fill="#38bdf8"/><ellipse cx="25" cy="40" rx="22" ry="14" fill="#f472b6"/><circle cx="25" cy="24" r="6" fill="#facc15"/>
+    </g>
+    <g transform="translate(192,55)">
+      <path d="M8,45 L42,45 L36,72 L14,72 Z" fill="#38bdf8"/><ellipse cx="25" cy="40" rx="22" ry="14" fill="#f472b6"/><circle cx="25" cy="24" r="6" fill="#facc15"/>
+    </g>
+  </g>
+  <!-- Tray 4 -->
+  <g transform="translate(430,490)">
+    <rect width="290" height="145" rx="22" fill="#1e1147" stroke="#c084fc" stroke-width="3"/>
+    <text x="145" y="34" text-anchor="middle" font-family="Nunito, Arial, sans-serif" font-weight="900" font-size="20" fill="#e9d5ff">Tray 4</text>
+    <g transform="translate(48,55)">
+      <path d="M8,45 L42,45 L36,72 L14,72 Z" fill="#38bdf8"/><ellipse cx="25" cy="40" rx="22" ry="14" fill="#f472b6"/><circle cx="25" cy="24" r="6" fill="#facc15"/>
+    </g>
+    <g transform="translate(120,55)">
+      <path d="M8,45 L42,45 L36,72 L14,72 Z" fill="#38bdf8"/><ellipse cx="25" cy="40" rx="22" ry="14" fill="#f472b6"/><circle cx="25" cy="24" r="6" fill="#facc15"/>
+    </g>
+    <g transform="translate(192,55)">
+      <path d="M8,45 L42,45 L36,72 L14,72 Z" fill="#38bdf8"/><ellipse cx="25" cy="40" rx="22" ry="14" fill="#f472b6"/><circle cx="25" cy="24" r="6" fill="#facc15"/>
+    </g>
+  </g>
+
+  <!-- Byte Badge Footer -->
+  <rect x="130" y="672" width="540" height="76" rx="38" fill="url(#gold3)"/>
+  <text x="400" y="720" text-anchor="middle" font-family="Nunito, Arial, sans-serif" font-weight="900" font-size="28" fill="#0f0724">Byte's Café: * repeats groups fast!</text>
+</svg>
