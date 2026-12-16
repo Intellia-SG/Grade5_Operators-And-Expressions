@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="bg4" cx="65%" cy="25%" r="80%">
+      <stop offset="0%" stop-color="#2e186a"/>
+      <stop offset="55%" stop-color="#170b3d"/>
+      <stop offset="100%" stop-color="#08031a"/>
+    </radialGradient>
+    <filter id="glow4">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg4)"/>
+  <circle cx="95" cy="110" r="3" fill="#38bdf8"/>
+  <circle cx="690" cy="95" r="4" fill="#facc15"/>
+  <circle cx="140" cy="690" r="3" fill="#c084fc"/>
+  <circle cx="660" cy="710" r="3" fill="#4ade80"/>
+
+  <!-- Header -->
+  <rect x="125" y="45" width="550" height="82" rx="41" fill="#14082c" stroke="#38bdf8" stroke-width="4" filter="url(#glow4)"/>
+  <text x="400" y="98" text-anchor="middle" font-family="Nunito, Arial, sans-serif" font-weight="900" font-size="38" fill="#38bdf8">PYTHON DIVISION (/)</text>
+
+  <!-- Formula Card -->
+  <rect x="145" y="152" width="510" height="105" rx="26" fill="#0f172a" fill-opacity="0.9" stroke="#facc15" stroke-width="4"/>
+  <text x="400" y="206" text-anchor="middle" font-family="monospace" font-weight="900" font-size="52" fill="#ffffff">12 <tspan fill="#38bdf8">/</tspan> 4 = <tspan fill="#4ade80">3.0</tspan></text>
+  <text x="400" y="242" text-anchor="middle" font-family="Nunito, Arial, sans-serif" font-weight="800" font-size="21" fill="#fde047">12 Cosmic Pizza Slices Shared Among 4 Friends!</text>
+
+  <!-- Central Cosmic Pizza -->
+  <circle cx="400" cy="405" r="115" fill="#f59e0b" stroke="#fde047" stroke-width="10"/>
+  <circle cx="400" cy="405" r="95" fill="#ef4444"/>
+  <circle cx="400" cy="405" r="82" fill="#facc15"/>
+  <!-- 12 Slice Lines -->
+  <g stroke="#b45309" stroke-width="3">
+    <line x1="400" y1="305" x2="400" y2="505"/>
+    <line x1="300" y1="405" x2="500" y2="405"/>
+    <line x1="313" y1="355" x2="487" y2="455"/>
+    <line x1="350" y1="318" x2="450" y2="492"/>
+    <line x1="450" y1="318" x2="350" y2="492"/>
+    <line x1="487" y1="355" x2="313" y2="455"/>
+  </g>
+  <circle cx="400" cy="405" r="28" fill="#14082c" stroke="#38bdf8" stroke-width="3"/>
+  <text x="400" y="414" text-anchor="middle" font-family="monospace" font-weight="900" font-size="22" fill="#ffffff">12</text>
+
+  <!-- 4 Friend Plates -->
+  <g transform="translate(55,555)">
+    <rect width="150" height="105" rx="20" fill="#1e1147" stroke="#4ade80" stroke-width="3"/>
+    <text x="75" y="34" text-anchor="middle" font-family="Nunito, Arial, sans-serif" font-weight="900" font-size="18" fill="#86efac">Robot 1</text>
+    <text x="75" y="72" text-anchor="middle" font-size="30">🍕🍕🍕</text>
+    <text x="75" y="96" text-anchor="middle" font-family="monospace" font-weight="900" font-size="16" fill="#ffffff">3.0 slices</text>
+  </g>
+  <g transform="translate(235,555)">
+    <rect width="150" height="105" rx="20" fill="#1e1147" stroke="#4ade80" stroke-width="3"/>
+    <text x="75" y="34" text-anchor="middle" font-family="Nunito, Arial, sans-serif" font-weight="900" font-size="18" fill="#86efac">Robot 2</text>
+    <text x="75" y="72" text-anchor="middle" font-size="30">🍕🍕🍕</text>
+    <text x="75" y="96" text-anchor="middle" font-family="monospace" font-weight="900" font-size="16" fill="#ffffff">3.0 slices</text>
+  </g>
+  <g transform="translate(415,555)">
+    <rect width="150" height="105" rx="20" fill="#1e1147" stroke="#4ade80" stroke-width="3"/>
+    <text x="75" y="34" text-anchor="middle" font-family="Nunito, Arial, sans-serif" font-weight="900" font-size="18" fill="#86efac">Robot 3</text>
+    <text x="75" y="72" text-anchor="middle" font-size="30">🍕🍕🍕</text>
+    <text x="75" y="96" text-anchor="middle" font-family="monospace" font-weight="900" font-size="16" fill="#ffffff">3.0 slices</text>
+  </g>
+  <g transform="translate(595,555)">
+    <rect width="150" height="105" rx="20" fill="#1e1147" stroke="#4ade80" stroke-width="3"/>
+    <text x="75" y="34" text-anchor="middle" font-family="Nunito, Arial, sans-serif" font-weight="900" font-size="18" fill="#86efac">Robot 4</text>
+    <text x="75" y="72" text-anchor="middle" font-size="30">🍕🍕🍕</text>
+    <text x="75" y="96" text-anchor="middle" font-family="monospace" font-weight="900" font-size="16" fill="#ffffff">3.0 slices</text>
+  </g>
+
+  <!-- Footer Note -->
+  <rect x="110" y="688" width="580" height="68" rx="34" fill="#14082c" stroke="#4ade80" stroke-width="3"/>
+  <text x="400" y="731" text-anchor="middle" font-family="Nunito, Arial, sans-serif" font-weight="900" font-size="25" fill="#86efac">In Python, / ALWAYS returns a decimal like 3.0!</text>
+</svg>
