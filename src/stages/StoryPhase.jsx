@@ -9,6 +9,8 @@ const STORY_SCENES = [
   {
     id: 1,
     short: "1. Language",
+    image: "/assets/images/slide1.jpg",
+    imageAlt: "Byte beside a glowing computer screen waking up a carnival helper robot",
     title: "Scene 1 – The Robot Language Mystery",
     body: "Byte discovers that robots need instructions to perform tasks. Python is a programming language that helps humans communicate instructions to computers. Python follows the exact instructions written by us!",
     code: 'print("Hello, Explorer!")',
@@ -18,6 +20,8 @@ const STORY_SCENES = [
   {
     id: 2,
     short: "2. Operators",
+    image: "/assets/images/slide2.jpg",
+    imageAlt: "Byte with glowing 5, +, and 3 crystals joining together into 8",
     title: "Scene 2 – The Magical Operator Symbols",
     body: "Operators are special symbols or keywords that perform operations on values. In 5 + 3, 5 is the first operand, + is the operator, 3 is the second operand, and 8 is the result!",
     code: "5 + 3  →  8",
@@ -27,6 +31,8 @@ const STORY_SCENES = [
   {
     id: 3,
     short: "3. Food Factory",
+    image: "/assets/images/slide3.jpg",
+    imageAlt: "Cheerful anime robot chef preparing burgers, cupcakes, and pizzas with operator sparks",
     title: "Scene 3 – The Arithmetic Food Factory",
     body: "In the robot food factory, arithmetic operators power every order: + adds, - subtracts, * multiplies trays, / divides, // gives whole groups, % finds leftovers, and ** raises to a power!",
     code: "10 + 5 = 15  |  10 // 3 = 3  |  10 % 3 = 1",
@@ -36,6 +42,8 @@ const STORY_SCENES = [
   {
     id: 4,
     short: "4. Expressions",
+    image: "/assets/images/slide4.jpg",
+    imageAlt: "Carnival Expression Builder Machine combining luminous orbs and operators into 20",
     title: "Scene 4 – The Expression Builder Machine",
     body: "An expression combines values, variables, and operators to produce a result. In 10 + 5 * 2, Python multiplies 5 * 2 first to get 10, then adds 10 to produce 20!",
     code: "10 + 5 * 2  →  10 + 10  →  20",
@@ -45,6 +53,8 @@ const STORY_SCENES = [
   {
     id: 5,
     short: "5. Security Gate",
+    image: "/assets/images/slide5.jpg",
+    imageAlt: "Two anime robot guards beside a glowing security gate displaying 5 > 3",
     title: "Scene 5 – The True or False Security Gate",
     body: "Comparison operators (==, !=, >, <, >=, <=) compare two values and return either True or False! Two robot guards check each test to open or close the security gate.",
     code: "5 > 3 → True   |   4 == 4 → True   |   7 < 2 → False",
@@ -54,6 +64,8 @@ const STORY_SCENES = [
   {
     id: 6,
     short: "6. Logic Robot",
+    image: "/assets/images/slide6.jpg",
+    imageAlt: "Byte helping a decision robot choose between glowing True and False pathways",
     title: "Scene 6 – The Logical Decision Robot",
     body: "Logical operators combine conditions! AND needs BOTH conditions to be True, OR needs AT LEAST ONE to be True, and NOT reverses a True or False result!",
     code: "(5 > 3) and (8 > 6) → True  |  not (5 > 3) → False",
@@ -63,6 +75,8 @@ const STORY_SCENES = [
   {
     id: 7,
     short: "7. Score Workshop",
+    image: "/assets/images/slide7.jpg",
+    imageAlt: "Byte turning a golden dial on a scoreboard chest reading score = 15",
     title: "Scene 7 – The Variable Upgrade Workshop",
     body: "Assignment operators store and update variable values! If score = 10, then score += 5 updates score from 10 to 15. You can also use -=, *=, and /=!",
     code: "score = 10  →  score += 5  →  15",
@@ -72,6 +86,8 @@ const STORY_SCENES = [
   {
     id: 8,
     short: "8. Order Matters!",
+    image: "/assets/images/slide8.jpg",
+    imageAlt: "Cheering robots around Byte beneath the glowing 11 finale archway",
     title: "Scene 8 – The Final Carnival Challenge: Order Matters!",
     body: "Fantastic work, Explorer! You helped Byte repair every machine in the Coding Carnival. Now you understand how Python uses operators and expressions to perform amazing tasks. But can you use these symbols yourself? Let's enter the Simulation Lab!",
     code: "5 + 3 * 2  →  5 + 6  →  11",
@@ -168,7 +184,7 @@ export function StoryPhase({ muted, storyDone, addXp, onCompleteStory, onDone, o
     playUnlockSfx();
     try {
       confetti({ particleCount: 110, spread: 80, origin: { y: 0.6 } });
-    } catch {}
+    } catch { }
     if (!storyDone) {
       if (addXp) addXp(30);
       if (onCompleteStory) onCompleteStory();
@@ -201,9 +217,8 @@ export function StoryPhase({ muted, storyDone, addXp, onCompleteStory, onDone, o
           <div className="flex items-center gap-1.5 overflow-x-auto sm:flex-wrap max-w-full pb-1 sm:pb-0">
             <button
               onClick={() => goToScene(0)}
-              className={`px-2.5 py-1 rounded-full text-[11px] font-extrabold border transition cursor-pointer ${
-                scenePos === 0 ? 'bg-amber-400 text-slate-950 border-white' : 'bg-[#120A33] border-white/15 text-slate-200 hover:border-amber-400/50'
-              }`}
+              className={`px-2.5 py-1 rounded-full text-[11px] font-extrabold border transition cursor-pointer ${scenePos === 0 ? 'bg-amber-400 text-slate-950 border-white' : 'bg-[#120A33] border-white/15 text-slate-200 hover:border-amber-400/50'
+                }`}
             >
               🎪 Intro
             </button>
@@ -211,13 +226,12 @@ export function StoryPhase({ muted, storyDone, addXp, onCompleteStory, onDone, o
               <button
                 key={s.id}
                 onClick={() => goToScene(s.id)}
-                className={`px-2.5 py-1 rounded-full text-[11px] font-extrabold border transition cursor-pointer ${
-                  scenePos === s.id
-                    ? 'bg-amber-400 text-slate-950 border-white shadow-md'
-                    : scenePos > s.id
+                className={`px-2.5 py-1 rounded-full text-[11px] font-extrabold border transition cursor-pointer ${scenePos === s.id
+                  ? 'bg-amber-400 text-slate-950 border-white shadow-md'
+                  : scenePos > s.id
                     ? 'bg-emerald-500/20 border-emerald-400/45 text-emerald-200'
                     : 'bg-[#120A33] border-white/15 text-slate-300 hover:border-cyan-400/50'
-                }`}
+                  }`}
               >
                 {s.short}
               </button>
@@ -231,8 +245,8 @@ export function StoryPhase({ muted, storyDone, addXp, onCompleteStory, onDone, o
         {/* ==================== CARNIVAL INTRO (STEP 0) ==================== */}
         {isIntro && (
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-center flex-1 min-h-0 overflow-y-auto py-1">
-            {/* Left: Animated Carnival Visual */}
-            <div className="lg:col-span-6 bg-[#0b041c] border-2 border-cyan-400/45 rounded-3xl p-4 flex flex-col gap-3 shadow-inner">
+            {/* Left: Anime Carnival Illustration + Interactive Glitch Machine */}
+            <div className="lg:col-span-6 bg-[#0b041c] border-2 border-cyan-400/45 rounded-3xl p-3 sm:p-4 flex flex-col gap-2.5 shadow-inner">
               <div className="flex items-center justify-between">
                 <span className="text-xs font-black uppercase tracking-wider text-amber-300">🎪 Byte&apos;s Coding Carnival</span>
                 <span className="text-[11px] font-black text-rose-300 bg-rose-500/20 border border-rose-400/40 px-2.5 py-0.5 rounded-full animate-pulse">
@@ -240,25 +254,32 @@ export function StoryPhase({ muted, storyDone, addXp, onCompleteStory, onDone, o
                 </span>
               </div>
 
-              <div className="grid grid-cols-2 gap-2.5">
+              <div className="w-full aspect-video max-h-[210px] sm:max-h-[240px] rounded-2xl overflow-hidden border-2 border-purple-400/40 shadow-lg bg-[#080316]">
+                <img
+                  src="/assets/images/story_intro.jpg"
+                  alt="Byte arriving at the twilight Coding Carnival"
+                  className="w-full h-full object-cover"
+                />
+              </div>
+
+              <div className="grid grid-cols-4 gap-1.5">
                 {[
-                  { id: 'calc', icon: '🧮', name: 'Broken Calculator', err: '5 + 3 * 2 = ???', msg: 'Forgot which operator runs first!' },
-                  { id: 'chef', icon: '👨‍🍳🤖', name: 'Robot Food Counter', err: '4 * 3 = ERR', msg: 'Robot chef forgot multiplication!' },
-                  { id: 'ticket', icon: '🎟️', name: 'Carnival Ticket Booth', err: '10 + 5 = ERR', msg: 'Ticket machine cannot add prices!' },
-                  { id: 'game', icon: '🕹️', name: 'Robot Game Station', err: 'score >= 50 ?', msg: 'Game robot cannot check scores!' }
+                  { id: 'calc', icon: '🧮', name: 'Calculator' },
+                  { id: 'chef', icon: '👨‍🍳', name: 'Chef Bot' },
+                  { id: 'ticket', icon: '🎟️', name: 'Tickets' },
+                  { id: 'game', icon: '🕹️', name: 'Games' }
                 ].map(item => (
                   <button
                     key={item.id}
                     onClick={() => { playClickSfx(); setInspectedBooth(item.id); }}
-                    className={`p-3 rounded-2xl border-2 text-left transition cursor-pointer ${
+                    className={`p-2 rounded-xl border text-center transition cursor-pointer ${
                       inspectedBooth === item.id
-                        ? 'bg-[#1d1042] border-amber-400 shadow-[0_0_16px_rgba(250,204,21,0.3)]'
+                        ? 'bg-[#1d1042] border-amber-400 shadow-[0_0_12px_rgba(250,204,21,0.3)]'
                         : 'bg-[#13082e] border-purple-400/30 hover:border-cyan-400'
                     }`}
                   >
-                    <div className="text-2xl mb-1">{item.icon}</div>
-                    <div className="font-display font-900 text-xs sm:text-sm text-white">{item.name}</div>
-                    <code className="text-[11px] font-mono text-rose-300">{item.err}</code>
+                    <div className="text-lg leading-none mb-0.5">{item.icon}</div>
+                    <div className="font-display font-900 text-[10px] sm:text-xs text-white truncate">{item.name}</div>
                   </button>
                 ))}
               </div>
@@ -298,8 +319,15 @@ export function StoryPhase({ muted, storyDone, addXp, onCompleteStory, onDone, o
         {/* ==================== 8 CONNECTED SCENES (STEPS 1..8) ==================== */}
         {currentScene && (
           <div key={currentScene.id} className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-center flex-1 min-h-0 overflow-y-auto py-1 fade-in-up">
-            {/* LEFT: Animated Interactive Scene Visual */}
-            <div className="lg:col-span-6 bg-[#0b041c] border-2 border-cyan-400/45 rounded-3xl p-4 sm:p-5 flex flex-col items-center justify-center gap-3 min-h-[260px] shadow-inner">
+            {/* LEFT: Anime Scene Illustration + Interactive Mini-Demo */}
+            <div className="lg:col-span-6 bg-[#0b041c] border-2 border-cyan-400/45 rounded-3xl p-3 sm:p-4 flex flex-col items-center justify-between gap-2.5 shadow-inner">
+              <div className="w-full aspect-video max-h-[210px] sm:max-h-[240px] rounded-2xl overflow-hidden border-2 border-purple-400/45 shadow-lg bg-[#080316] shrink-0">
+                <img
+                  src={currentScene.image}
+                  alt={currentScene.imageAlt}
+                  className="w-full h-full object-cover"
+                />
+              </div>
               {/* SCENE 1 VISUAL: print() + input() & int() */}
               {currentScene.id === 1 && (
                 <>
@@ -322,9 +350,8 @@ export function StoryPhase({ muted, storyDone, addXp, onCompleteStory, onDone, o
                     <>
                       <div className="flex items-center gap-5">
                         <CarnivalByte mood="happy" size={64} />
-                        <div className={`p-3 rounded-2xl border-2 transition-all duration-500 ${
-                          robotAwake ? 'bg-emerald-500/20 border-emerald-400 scale-105' : 'bg-slate-900 border-slate-600 opacity-75'
-                        }`}>
+                        <div className={`p-3 rounded-2xl border-2 transition-all duration-500 ${robotAwake ? 'bg-emerald-500/20 border-emerald-400 scale-105' : 'bg-slate-900 border-slate-600 opacity-75'
+                          }`}>
                           <div className="text-4xl text-center">{robotAwake ? '🤖✨' : '🤖💤'}</div>
                           <div className="text-xs font-black text-center text-white mt-1">
                             {robotAwake ? 'Hello, Explorer!' : 'Sleeping Robot'}
@@ -417,9 +444,8 @@ export function StoryPhase({ muted, storyDone, addXp, onCompleteStory, onDone, o
                       <button
                         key={d.op}
                         onClick={() => { playClickSfx(); setArithIdx(i); }}
-                        className={`px-3 py-1.5 rounded-xl font-mono font-900 text-sm cursor-pointer border transition ${
-                          arithIdx === i ? 'bg-amber-400 text-slate-950 border-white scale-105' : 'bg-[#14082c] text-cyan-300 border-purple-400/40'
-                        }`}
+                        className={`px-3 py-1.5 rounded-xl font-mono font-900 text-sm cursor-pointer border transition ${arithIdx === i ? 'bg-amber-400 text-slate-950 border-white scale-105' : 'bg-[#14082c] text-cyan-300 border-purple-400/40'
+                          }`}
                       >
                         {d.op}
                       </button>
@@ -465,9 +491,8 @@ export function StoryPhase({ muted, storyDone, addXp, onCompleteStory, onDone, o
                       <button
                         key={t.expr}
                         onClick={() => { playRunSfx(); setCmpTestIdx(i); }}
-                        className={`px-3 py-1 rounded-xl font-mono font-900 text-xs cursor-pointer border ${
-                          cmpTestIdx === i ? 'bg-amber-400 text-slate-950 border-white' : 'bg-[#14082c] text-cyan-300 border-purple-400/40'
-                        }`}
+                        className={`px-3 py-1 rounded-xl font-mono font-900 text-xs cursor-pointer border ${cmpTestIdx === i ? 'bg-amber-400 text-slate-950 border-white' : 'bg-[#14082c] text-cyan-300 border-purple-400/40'
+                          }`}
                       >
                         {t.expr}
                       </button>
@@ -475,11 +500,10 @@ export function StoryPhase({ muted, storyDone, addXp, onCompleteStory, onDone, o
                   </div>
                   <div className="flex items-center gap-4">
                     <span className="text-3xl">🤖🛡️</span>
-                    <div className={`px-6 py-3 rounded-2xl border-2 font-mono font-900 text-xl transition-all ${
-                      cmpTests[cmpTestIdx].res
-                        ? 'bg-emerald-500/20 border-emerald-400 text-emerald-300'
-                        : 'bg-rose-500/20 border-rose-400 text-rose-300'
-                    }`}>
+                    <div className={`px-6 py-3 rounded-2xl border-2 font-mono font-900 text-xl transition-all ${cmpTests[cmpTestIdx].res
+                      ? 'bg-emerald-500/20 border-emerald-400 text-emerald-300'
+                      : 'bg-rose-500/20 border-rose-400 text-rose-300'
+                      }`}>
                       {cmpTests[cmpTestIdx].res ? 'True • GATE OPEN 🚪' : 'False • GATE CLOSED 🔒'}
                     </div>
                     <span className="text-3xl">🛡️🤖</span>
@@ -496,23 +520,20 @@ export function StoryPhase({ muted, storyDone, addXp, onCompleteStory, onDone, o
                       <button
                         key={t.expr}
                         onClick={() => { playRunSfx(); setLogicIdx(i); }}
-                        className={`px-3 py-1 rounded-xl font-mono font-900 text-xs cursor-pointer border ${
-                          logicIdx === i ? 'bg-amber-400 text-slate-950 border-white' : 'bg-[#14082c] text-cyan-300 border-purple-400/40'
-                        }`}
+                        className={`px-3 py-1 rounded-xl font-mono font-900 text-xs cursor-pointer border ${logicIdx === i ? 'bg-amber-400 text-slate-950 border-white' : 'bg-[#14082c] text-cyan-300 border-purple-400/40'
+                          }`}
                       >
                         {t.expr}
                       </button>
                     ))}
                   </div>
                   <div className="flex items-center gap-4">
-                    <div className={`px-4 py-2 rounded-xl border-2 font-black text-sm ${
-                      logicTests[logicIdx].res ? 'bg-emerald-500/25 border-emerald-400 text-emerald-300 scale-105' : 'bg-white/5 border-white/15 text-slate-500'
-                    }`}>
+                    <div className={`px-4 py-2 rounded-xl border-2 font-black text-sm ${logicTests[logicIdx].res ? 'bg-emerald-500/25 border-emerald-400 text-emerald-300 scale-105' : 'bg-white/5 border-white/15 text-slate-500'
+                      }`}>
                       ✅ YES Path (True)
                     </div>
-                    <div className={`px-4 py-2 rounded-xl border-2 font-black text-sm ${
-                      !logicTests[logicIdx].res ? 'bg-rose-500/25 border-rose-400 text-rose-300 scale-105' : 'bg-white/5 border-white/15 text-slate-500'
-                    }`}>
+                    <div className={`px-4 py-2 rounded-xl border-2 font-black text-sm ${!logicTests[logicIdx].res ? 'bg-rose-500/25 border-rose-400 text-rose-300 scale-105' : 'bg-white/5 border-white/15 text-slate-500'
+                      }`}>
                       ❌ NO Path (False)
                     </div>
                   </div>
@@ -675,13 +696,12 @@ export function StoryPhase({ muted, storyDone, addXp, onCompleteStory, onDone, o
                   key={s.id}
                   onClick={() => goToScene(s.id)}
                   aria-label={`Go to scene ${s.id}`}
-                  className={`h-2.5 rounded-full transition-all cursor-pointer ${
-                    scenePos === s.id
-                      ? 'w-6 bg-cyan-400 shadow-[0_0_10px_rgba(56,189,248,0.85)]'
-                      : scenePos > s.id
+                  className={`h-2.5 rounded-full transition-all cursor-pointer ${scenePos === s.id
+                    ? 'w-6 bg-cyan-400 shadow-[0_0_10px_rgba(56,189,248,0.85)]'
+                    : scenePos > s.id
                       ? 'w-2.5 bg-emerald-400'
                       : 'w-2.5 bg-white/25 hover:bg-white/50'
-                  }`}
+                    }`}
                 />
               ))}
             </div>
